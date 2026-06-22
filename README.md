@@ -1,6 +1,7 @@
 # ESP32 Digital Oscilloscope
 
-![Project Image Placeholder](Hardware_Images/image.png) <!-- Replace this with your actual main project image -->
+<img width="1176" height="732" alt="image" src="https://github.com/user-attachments/assets/7c5555b4-7b2c-4b1b-9a08-a403c3d9107a" />
+
 
 A DIY, low-cost, and highly capable digital oscilloscope powered by an ESP32 microcontroller and a 2.4" ILI9341 SPI TFT display. This standalone pocket oscilloscope provides real-time signal visualization with a custom 4-button UI, allowing you to auto-scale waveforms, adjust voltage/time divisions, and apply digital filters on the fly.
 
